@@ -16,10 +16,10 @@ TrendThread is a menu-driven Python program that helps a fashion store manage in
 | Best seller | Graphic T-Shirt |
 | Slowest product | Puffer Jacket |
 
-![Revenue by category](charts/revenue_by_category.png)
-![Profit by category](charts/profit_by_category.png)
-![Units sold](charts/units_sold.png)
-![Stock levels](charts/stock_levels.png)
+![Revenue by category](revenue_by_category.png)
+![Profit by category](profit_by_category.png)
+![Units sold](units_sold.png)
+![Stock levels](stock_levels.png)
 
 ## How to run
     python trendthread.py
