@@ -1,0 +1,11 @@
+sku,name,category,size,colour,stock,price,cost,sold
+SKU001,Classic White Shirt,Shirts,M,White,35,899,420,120
+SKU002,Linen Blue Shirt,Shirts,L,Blue,42,1299,610,95
+SKU003,Graphic T-Shirt,T-Shirts,M,Black,60,699,260,210
+SKU004,Pink T-Shirt,T-Shirts,S,Pink,9,599,220,155
+SKU005,Straight Fit Jeans,Jeans,M,Blue,22,1799,850,130
+SKU006,Wide Leg Jeans,Jeans,L,Blue,4,1999,940,75
+SKU007,Floral Summer Dress,Dresses,S,Floral,5,1599,700,180
+SKU008,Black Midi Dress,Dresses,M,Black,25,1899,820,88
+SKU009,Hooded Sweatshirt,Sweatshirts,M,Grey,48,1499,680,105
+SKU010,Puffer Jacket,Jackets,L,Olive,2,2999,1550,45

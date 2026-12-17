@@ -1,0 +1,24 @@
+TRENDTHREAD BUSINESS REPORT
+===========================
+Total Revenue: Rs. 1601997
+Total Profit: Rs. 884637
+Total Units Sold: 1203
+
+PRODUCT PERFORMANCE
+Classic White Shirt - Units Sold: 120
+Linen Blue Shirt - Units Sold: 95
+Graphic T-Shirt - Units Sold: 210
+Pink T-Shirt - Units Sold: 155
+Straight Fit Jeans - Units Sold: 130
+Wide Leg Jeans - Units Sold: 75
+Floral Summer Dress - Units Sold: 180
+Black Midi Dress - Units Sold: 88
+Hooded Sweatshirt - Units Sold: 105
+Puffer Jacket - Units Sold: 45
+
+RECOMMENDATIONS
+1. Refill products with low stock.
+2. Focus on best-selling products.
+3. Review slow-moving products.
+4. Maintain sufficient inventory.
+5. Monitor profit margins.

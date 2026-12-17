@@ -1,0 +1,112 @@
+[
+    {
+        "sku": "SKU001",
+        "name": "Classic White Shirt",
+        "category": "Shirts",
+        "size": "M",
+        "colour": "White",
+        "stock": 35,
+        "price": 899,
+        "cost": 420,
+        "sold": 120
+    },
+    {
+        "sku": "SKU002",
+        "name": "Linen Blue Shirt",
+        "category": "Shirts",
+        "size": "L",
+        "colour": "Blue",
+        "stock": 42,
+        "price": 1299,
+        "cost": 610,
+        "sold": 95
+    },
+    {
+        "sku": "SKU003",
+        "name": "Graphic T-Shirt",
+        "category": "T-Shirts",
+        "size": "M",
+        "colour": "Black",
+        "stock": 60,
+        "price": 699,
+        "cost": 260,
+        "sold": 210
+    },
+    {
+        "sku": "SKU004",
+        "name": "Pink T-Shirt",
+        "category": "T-Shirts",
+        "size": "S",
+        "colour": "Pink",
+        "stock": 9,
+        "price": 599,
+        "cost": 220,
+        "sold": 155
+    },
+    {
+        "sku": "SKU005",
+        "name": "Straight Fit Jeans",
+        "category": "Jeans",
+        "size": "M",
+        "colour": "Blue",
+        "stock": 22,
+        "price": 1799,
+        "cost": 850,
+        "sold": 130
+    },
+    {
+        "sku": "SKU006",
+        "name": "Wide Leg Jeans",
+        "category": "Jeans",
+        "size": "L",
+        "colour": "Blue",
+        "stock": 4,
+        "price": 1999,
+        "cost": 940,
+        "sold": 75
+    },
+    {
+        "sku": "SKU007",
+        "name": "Floral Summer Dress",
+        "category": "Dresses",
+        "size": "S",
+        "colour": "Floral",
+        "stock": 5,
+        "price": 1599,
+        "cost": 700,
+        "sold": 180
+    },
+    {
+        "sku": "SKU008",
+        "name": "Black Midi Dress",
+        "category": "Dresses",
+        "size": "M",
+        "colour": "Black",
+        "stock": 25,
+        "price": 1899,
+        "cost": 820,
+        "sold": 88
+    },
+    {
+        "sku": "SKU009",
+        "name": "Hooded Sweatshirt",
+        "category": "Sweatshirts",
+        "size": "M",
+        "colour": "Grey",
+        "stock": 48,
+        "price": 1499,
+        "cost": 680,
+        "sold": 105
+    },
+    {
+        "sku": "SKU010",
+        "name": "Puffer Jacket",
+        "category": "Jackets",
+        "size": "L",
+        "colour": "Olive",
+        "stock": 2,
+        "price": 2999,
+        "cost": 1550,
+        "sold": 45
+    }
+]

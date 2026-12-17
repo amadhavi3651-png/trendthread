@@ -1,0 +1,145 @@
+TRENDTHREAD PROJECT STARTED
+Total Products Loaded: 10
+
+
+========================================
+ TRENDTHREAD - FASHION STORE ANALYTICS
+========================================
+1. Add New Product
+2. View All Products
+3. Record Sale
+4. Search Product
+5. Update Stock
+6. Low Stock Analysis
+7. Sales Analysis
+8. Data Cleaning
+9. Create SQLite Database
+10. Export JSON Report
+11. Generate Business Report
+12. Exit
+
+Enter your choice (1-12): 
+========== SALES ANALYSIS ==========
+Total Revenue: Rs. 1601997
+Total Gross Profit: Rs. 884637
+Total Units Sold: 1203
+Gross Profit Margin: 55.22 %
+
+REVENUE BY CATEGORY
+Shirts : Rs. 231285
+T-Shirts : Rs. 239635
+Jeans : Rs. 383795
+Dresses : Rs. 454932
+Sweatshirts : Rs. 157395
+Jackets : Rs. 134955
+
+Top Performing Category: Dresses
+Best Selling Product: Graphic T-Shirt
+Slow Moving Product: Puffer Jacket
+
+
+========================================
+ TRENDTHREAD - FASHION STORE ANALYTICS
+========================================
+1. Add New Product
+2. View All Products
+3. Record Sale
+4. Search Product
+5. Update Stock
+6. Low Stock Analysis
+7. Sales Analysis
+8. Data Cleaning
+9. Create SQLite Database
+10. Export JSON Report
+11. Generate Business Report
+12. Exit
+
+Enter your choice (1-12): 
+========== LOW STOCK PRODUCTS ==========
+Pink T-Shirt - Stock: 9
+Wide Leg Jeans - Stock: 4
+Floral Summer Dress - Stock: 5
+Puffer Jacket - Stock: 2
+
+
+========================================
+ TRENDTHREAD - FASHION STORE ANALYTICS
+========================================
+1. Add New Product
+2. View All Products
+3. Record Sale
+4. Search Product
+5. Update Stock
+6. Low Stock Analysis
+7. Sales Analysis
+8. Data Cleaning
+9. Create SQLite Database
+10. Export JSON Report
+11. Generate Business Report
+12. Exit
+
+Enter your choice (1-12): 
+Business report created successfully!
+TRENDTHREAD BUSINESS REPORT
+===========================
+Total Revenue: Rs. 1601997
+Total Profit: Rs. 884637
+Total Units Sold: 1203
+
+PRODUCT PERFORMANCE
+Classic White Shirt - Units Sold: 120
+Linen Blue Shirt - Units Sold: 95
+Graphic T-Shirt - Units Sold: 210
+Pink T-Shirt - Units Sold: 155
+Straight Fit Jeans - Units Sold: 130
+Wide Leg Jeans - Units Sold: 75
+Floral Summer Dress - Units Sold: 180
+Black Midi Dress - Units Sold: 88
+Hooded Sweatshirt - Units Sold: 105
+Puffer Jacket - Units Sold: 45
+
+RECOMMENDATIONS
+1. Refill products with low stock.
+2. Focus on best-selling products.
+3. Review slow-moving products.
+4. Maintain sufficient inventory.
+5. Monitor profit margins.
+
+
+========================================
+ TRENDTHREAD - FASHION STORE ANALYTICS
+========================================
+1. Add New Product
+2. View All Products
+3. Record Sale
+4. Search Product
+5. Update Stock
+6. Low Stock Analysis
+7. Sales Analysis
+8. Data Cleaning
+9. Create SQLite Database
+10. Export JSON Report
+11. Generate Business Report
+12. Exit
+
+Enter your choice (1-12): JSON report exported successfully!
+
+
+========================================
+ TRENDTHREAD - FASHION STORE ANALYTICS
+========================================
+1. Add New Product
+2. View All Products
+3. Record Sale
+4. Search Product
+5. Update Stock
+6. Low Stock Analysis
+7. Sales Analysis
+8. Data Cleaning
+9. Create SQLite Database
+10. Export JSON Report
+11. Generate Business Report
+12. Exit
+
+Enter your choice (1-12): 
+Thank you for using TrendThread!
